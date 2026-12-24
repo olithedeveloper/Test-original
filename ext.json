@@ -1,18 +1,12 @@
 {
   "identifier": "custom.theme.5acc90c3936a9476bad89d47",
   "name": "Test original",
-  "content_type": "SN|Theme",
-  "area": "themes",
   "version": "1.0.0",
   "description": "Test original theme for Standard Notes",
-  "url": "https://olithedeveloper.github.io/Test-original/src/main.css",
+  "content_type": "SN|Theme",
+  "area": "themes",
+  "main": "theme.css",
+  "url": "https://olithedeveloper.github.io/Test-original/theme.css",
   "latest_url": "https://olithedeveloper.github.io/Test-original/ext.json",
-  "download_url": "https://olithedeveloper.github.io/Test-original/main.zip",
-  "marketing_url": "https://github.com/olithedeveloper/Test-original",
-  "dock_icon": {
-    "type": "circle",
-    "background_color": "#12111a",
-    "foreground_color": "#c4adff",
-    "border_color": "#60527c"
-  }
+  "download_url": "https://olithedeveloper.github.io/Test-original/theme.zip"
 }
