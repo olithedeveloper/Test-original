@@ -17,7 +17,7 @@
   --sn-stylekit-editor-background-color: #fffbef;
   --sn-stylekit-editor-foreground-color: #504636;
   --sn-stylekit-paragraph-text-color: #504636;
-  --sn-stylekit-editor-font-family: system-ui, sans-serif;
+  --sn-stylekit-editor-font-family: Georgia, serif;
   --sn-stylekit-general-border-radius: 5px;
   --sn-stylekit-info-backdrop-color: #e6d1bc;
   --sn-stylekit-input-border-color: #dccfb7;
@@ -44,6 +44,7 @@
 
 #blocks-editor, #plain-editor, textarea#note-text-editor {
   font-family: var(--sn-stylekit-editor-font-family);
-  font-size: 14px;
-  line-height: 1.65;
+  font-size: 16px;
+  line-height: 1.60;
+
 }

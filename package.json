@@ -1,0 +1,8 @@
+{
+  "name": "test-original",
+  "version": "1.0.0",
+  "main": "src/main.css",
+  "sn": {
+    "main": "src/main.css"
+  }
+}
