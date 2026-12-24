@@ -5,10 +5,10 @@
   "area": "themes",
   "version": "1.0.0",
   "description": "Test original theme for Standard Notes",
-  "main": "main.css",
   "url": "https://olithedeveloper.github.io/Test-original/src/main.css",
   "latest_url": "https://olithedeveloper.github.io/Test-original/ext.json",
   "download_url": "https://olithedeveloper.github.io/Test-original/main.zip",
+  "marketing_url": "https://github.com/olithedeveloper/Test-original",
   "dock_icon": {
     "type": "circle",
     "background_color": "#12111a",
